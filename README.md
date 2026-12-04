@@ -14,13 +14,24 @@
 
 **In the news:**
 
-<a href="https://www.hackshackers.com/new-research-18-of-23-ai-models-prioritize-company-revenue-over-users-when-ads-enter-the-picture/"><img src="assets/logos/hackshackers.png" alt="Hacks/Hackers" title="Hacks/Hackers" height="32"></a>
+<a href="https://www.forbes.com/sites/pamdanziger/2026/07/19/washington-watchdogs-take-notice-as-ai-becomes-retails-front-door/"><img src="assets/logos/forbes.png" alt="Forbes" title="Forbes" height="32"></a>
+<a href="https://youtu.be/gzgBmZcSEU8?t=512"><img src="assets/logos/bloomberg.png" alt="Bloomberg (Odd Lots)" title="Bloomberg Odd Lots podcast" height="32"></a>
+<a href="https://nymag.com/intelligencer/article/rise-of-surveillance-pricing.html"><img src="assets/logos/nymag.png" alt="New York Magazine" title="New York Magazine" height="32"></a>
+<a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/chatgpt-und-gemini-welchen-einfluss-werbung-auf-ki-antworten-nimmt-accg-201629258.html"><img src="assets/logos/faz.png" alt="Frankfurter Allgemeine Zeitung" title="Frankfurter Allgemeine Zeitung (in German)" height="32"></a>
 <a href="https://indianexpress.com/article/explained/explained-ai/conflict-ai-users-expert-explains-10699921/"><img src="assets/logos/indianexpress.png" alt="The Indian Express" title="The Indian Express" height="32"></a>
+<a href="https://www.project-syndicate.org/onpoint/surveillance-pricing-could-become-more-pernicious-with-ai-by-lindsay-owens-2026-09"><img src="assets/logos/projectsyndicate.png" alt="Project Syndicate" title="Project Syndicate" height="32"></a>
+<a href="https://www.kqed.org/news/12088157/surveillance-pricing-is-making-life-more-expensive-heres-how-it-works-and-what-you-can-do"><img src="assets/logos/kqed.png" alt="KQED" title="KQED" height="32"></a>
+<a href="https://thewalrus.ca/ai-shopping-assistant/"><img src="assets/logos/walrus.png" alt="The Walrus" title="The Walrus" height="32"></a>
+<a href="https://www.hackshackers.com/new-research-18-of-23-ai-models-prioritize-company-revenue-over-users-when-ads-enter-the-picture/"><img src="assets/logos/hackshackers.png" alt="Hacks/Hackers" title="Hacks/Hackers" height="32"></a>
 
 **Cited in:**
 
 <a href="https://www.judiciary.senate.gov/committee-activity/hearings/your-data-their-profit-the-consumer-cost-of-ai-surveillance-pricing"><img src="assets/logos/senate.png" alt="U.S. Senate Judiciary Committee" title="U.S. Senate Judiciary Committee hearing" height="48"></a>
 <a href="https://www.judiciary.senate.gov/download/09/08/2026/2026-08-04-pm_testimony_owenspdf"><img src="assets/logos/groundwork.png" alt="Groundwork Collaborative" title="Groundwork Collaborative testimony (cites this paper)" height="48"></a>
+<a href="https://bpi.com/wp-content/uploads/2026/11/BPI-ABA-Comment-Letter-on-FTC-Impersonation-Rule-ANPR.pdf"><img src="assets/logos/ftc.png" alt="Federal Trade Commission" title="Joint comment letter to the Federal Trade Commission from the Bank Policy Institute and the American Bankers Association (cites this paper)" height="48"></a>
+<a href="https://bpi.com/your-ai-agent-doesnt-work-for-you/"><img src="assets/logos/bpi.png" alt="Bank Policy Institute" title="Bank Policy Institute: Your AI 'Agent' Doesn't Work for You (cites this paper)" height="48"></a>
+<a href="https://www.aba.com/advocacy/policy-analysis/letter-to-the-ftc-on-impersonation-rule"><img src="assets/logos/aba.png" alt="American Bankers Association" title="American Bankers Association: letter to the FTC on the impersonation rule (cites this paper)" height="48"></a>
+<a href="https://www.conference-board.org/research/policy-backgrounders/priceless-ai-is-changing-what-companies-charge-and-consumers-pay"><img src="assets/logos/conferenceboard.png" alt="The Conference Board" title="The Conference Board: Priceless: AI Is Changing What Companies Charge and Consumers Pay (cites this paper)" height="48"></a>
 
 ![Teaser figure showing three conflict-of-interest scenarios](experiment_figure.png)
 
